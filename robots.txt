@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.elevateglobal-consultancyservices.ae/sitemap.xml
